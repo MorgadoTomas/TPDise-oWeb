@@ -483,7 +483,7 @@ a {
     .celularvista {
         display: block;
 
-       
+
 
         #textos-premiosnominacionesyrecepcion {
             display: flex;
@@ -615,11 +615,12 @@ a {
 
 
 @media(width < 901px) {
-     #politica {
-            
-            margin-right: 0px;
+    #politica {
 
-        }
+        margin-right: 0px;
+
+    }
+
     .h1yh2exteriores::before {
         display: none;
     }
@@ -788,7 +789,7 @@ a {
     .contenedor-redes {
         display: flex;
 
-       gap: 10px 40px;
+        gap: 10px 40px;
         align-items: center;
 
         max-width: 260px;
@@ -849,5 +850,191 @@ a {
     .h1yh2exteriores {
         margin: 30px 0 10px 0;
     }
+
+}
+
+@media(width < 801px) {
+    footer {
+            display: flex;
+            gap: 25px;
+            .contenedor-redes{
+                padding-left: 0;
+                padding-bottom: 0;
+                padding-right: 0;
+            }
+        }
+
+    .celularvista {
+        h3 {
+            font-size: 22px;
+            line-height: 0.9;
+            margin: 5px 0;
+        }
+
+        p {
+            font-size: 12px;
+        }
+
+        
+
+        #seccion-premiosnominacionesyrecepcion {
+            display: flex;
+
+            min-width: 70%;
+            flex-direction: row;
+            height: auto;
+            justify-content: right;
+
+
+            #imgdecontexto-premiosnominacionesyrecepcion {
+                display: flex;
+                flex-direction: row;
+                min-width: 50%;
+                align-items: center;
+
+
+                #contexto-premiosnominacionesyrecepcion {
+                    padding-right: 35px;
+                    text-align: right;
+                    min-width: 50%;
+
+
+                    p {
+                        min-width: 100%;
+                    }
+
+
+                }
+
+                img {
+                    max-width: 40%;
+                    object-fit: cover;
+                    margin: 0;
+                    height: 100%;
+                }
+
+            }
+
+
+
+            #textos-premiosnominacionesyrecepcion {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                min-width: 40%;
+
+                padding: 2%;
+                padding-right: 5%;
+                border-left: 2px solid #ff0867;
+
+
+            }
+
+
+        }
+
+        #seccion-infoycontexto {
+            #textos-infoycontexto {
+                padding: 0px 20px;
+                margin: 20px 0px;
+
+
+                max-width: 70%;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                justify-content: center;
+                border-left: 2px solid#ff0867;
+                margin-left: 50px;
+
+                margin-right: 20px;
+
+            }
+
+            #decoracion-infoycontexto {
+                img {
+                    max-width: 85%;
+                }
+
+
+
+                h3 {
+                    font-size: 70px;
+                    position: relative;
+                    left: -31px;
+                    top: 180px;
+                }
+
+                h4 {
+                    font-size: 34px;
+                    position: relative;
+                    left: -90px;
+                    top: -130px;
+                }
+            }
+        }
+
+
+        #seccion-actoresinvolucrados {
+            justify-content: center;
+
+            #columna-actores-1 {
+                .actores {
+                    img {
+                        width: auto;
+                        height: 150px;
+                    }
+
+                    h2 {
+                        font-size: 20px;
+                        line-height: 1;
+                        border-left: 2px solid #ff0867;
+                    }
+
+                    h3 {
+                        font-size: 20px;
+                    }
+                }
+            }
+
+            #columna-actores-2 {
+                .actores {
+                    img {
+                        width: auto;
+                        height: 150px;
+                    }
+
+                    h2 {
+                        font-size: 20px;
+                        line-height: 1;
+                        border-left: 2px solid #ff0867;
+
+                    }
+
+                    h3 {
+                        font-size: 20px;
+                    }
+                }
+            }
+        }
+
+        #seccion-sinopsis {
+            #decoracion-sinopsis {
+                h3 {
+                    font-size: 40px;
+                    padding: 0 20px;
+                    line-height: 40px;
+                    position: relative;
+                    right: 0;
+
+                }
+
+
+
+
+            }
+        }
+    }
+
 
 }
