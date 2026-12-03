@@ -1,252 +1,346 @@
-#soporte::after {
-    content: "";
-    display: block;
-    width: 2px;
-    height: 140px;
-    background-color: #ff0867;
-    margin: 0px;
-    position: absolute;
-    top: 122.8%;
-
-
-
+.contenedor-produccion {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
 }
 
+.h1yh2exteriores::before {
+    display: none;
+    content: none;
+}
 
-#seccionflex {
+.h1yh2exteriores {
+    margin: 0;
     display: flex;
-    gap: 20px;
-    justify-content: center;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.h1-exteriores {
+    margin: 0;
+    position: static;
+    left: auto;
+    font-size: clamp(1.6rem, 2.8vw, 2.6rem);
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+.h2-exteriores {
+    margin: 0;
+    position: static;
+    left: auto;
+    font-size: clamp(1rem, 1.7vw, 1.5rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: #ffffff;
 }
 
 #titulosup {
-    display: flex;
-    flex-direction: column;
-    margin: 0;
-    margin-left: 8.9%;
-    padding: 0.5%;
-
-
-
+    border-left: 3px solid crimson;
+    padding-left: 18px;
+    align-self: flex-start;
 }
-
 
 #tituloinferior {
-    display: flex;
+    border-right: 3px solid crimson;
+    padding-right: 18px;
     text-align: right;
-    margin: 0;
-    margin-right: 10.8%;
+    align-self: flex-end;
+}
+
+#seccionflex {
+    display: flex;
+    flex-direction: row;
+    gap: 22px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.tarjeta-produccion {
+    border-radius: 0 35px 35px 35px;
+    padding: 26px 28px;
+}
+
+#seccion-produccionyestudios {
+    flex: 1 1 46%;
+    display: flex;
+}
+
+#textos-produccionyestudios-columna1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 10px;
+    width: 100%;
+}
+
+#textos-produccionyestudios {
+    flex: 1;
+    display: flex;
     flex-direction: column;
-    padding: 0.5%;
-
+    justify-content: space-between;
+    gap: 18px;
 }
 
-
-
-#tituloinferior::before {
-    content: "";
-    display: block;
-    width: 2px;
-    height: 65px;
-    background-color: #ff0867;
-    margin: 5px;
-    position: absolute;
-    right: 10.3%;
-    top: 107.6%;
+#decoracion-produccionyestudios {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    gap: 6px;
+    border-left: 2px solid crimson;
+    padding-left: 14px;
+    flex-shrink: 0;
 }
 
+#decoracion-produccionyestudios h4 {
+    writing-mode: vertical-rl;
+    font-weight: 300;
+    font-size: clamp(1rem, 1.45vw, 1.35rem);
+    line-height: 1;
+    color: #9b9b9b;
+    letter-spacing: 0.7px;
+    white-space: nowrap;
+    text-align: justify;
+    text-align-last: justify;
+}
 
+#decoracion-produccionyestudios h3 {
+    writing-mode: vertical-rl;
+    font-size: clamp(3.2rem, 4.6vw, 5rem);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    line-height: 0.85;
+    color: #ffffff;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
+#seccion-curiosidadesdelrodaje {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#textocolumna2 {
+    display: flex;
+    width: 100%;
+    padding-top: 56px;
+}
+
+#textos-produccionyestudios-columna2 {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    width: 100%;
+    align-items: flex-start;
+}
+
+#textos-produccionyestudios-columna2 .espaciados {
+    flex: 1;
+}
+
+.grupo-curiosidades {
+    border-top: 2px solid rgb(0, 0, 0);
+    border-left: 2px solid rgb(0, 0, 0);
+    padding-top: 20px;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
 
 #ultimaseccion {
     display: flex;
     flex-direction: row;
-    min-height: 61%;
-
-
-
-}
-
-#decoracion::before {
-    content: "";
-    display: block;
-    width: 20.48%;
-    height: 2px;
-    background-color: #ff0867;
-    margin: 20px auto;
-    position: absolute;
-    top: 81%;
-    right: 10.58%;
-
-
-}
-
-#decoracion::after {
-    content: "";
-    display: block;
-    width: 2px;
-    height: 23.6%;
-    background-color: #ff0867;
-    margin: 20px auto;
-    position: absolute;
-    top: 81%;
-    right: 31%;
-
-
-}
-
-
-.fondodegradado {
+    gap: 24px;
+    flex: 1;
     width: 100%;
+}
 
+#textos-curiosidadesdelrodaje {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
 
-    #seccion-curiosidadesdelrodaje {
-        display: flex;
+#decoracion-textos-curiosidadesdelrodaje {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+#decoracion {
+    border-top: 2px solid crimson;
+    border-left: 2px solid crimson;
+    padding: 20px 12px 12px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    flex: 1;
+}
+
+#decoracion h3 {
+    font-size: clamp(1.3rem, 2.2vw, 2rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+#decoracion h4 {
+    font-size: clamp(1rem, 1.5vw, 1.4rem);
+    font-weight: 300;
+    color: #9b9b9b;
+}
+
+.espaciados {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.espaciados h3 {
+    font-size: clamp(1.1rem, 1.55vw, 1.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+.espaciados p {
+    font-size: clamp(0.78rem, 0.9vw, 0.8rem);
+    line-height: 1.38;
+    color: #e6e6e6;
+}
+
+@media (max-width: 1024px) {
+    #seccionflex {
         flex-direction: column;
-        max-width: 40%;
+    }
+
+    #seccion-produccionyestudios,
+    #seccion-curiosidadesdelrodaje {
+        flex: 1 1 100%;
+    }
+
+    #decoracion-produccionyestudios h3 {
+        font-size: clamp(2.8rem, 4.5vw, 3.8rem);
+        letter-spacing: 0.1em;
+    }
+
+    #decoracion-produccionyestudios h4 {
+        font-size: clamp(1rem, 1.5vw, 1.3rem);
+    }
+}
+
+@media (max-width: 768px) {
+    .fondodegradado {
+        padding: 24px 0;
+    }
+
+    .contenedor-produccion {
+        width: 90%;
+        margin: 0 auto;
         gap: 20px;
-
-
-        #textos-produccionyestudios-columna2 {
-
-            display: flex;
-
-
-        }
-
-        #textos-curiosidadesdelrodaje {
-            display: flex;
-            flex-direction: column;
-
-        }
-
-        #decoracion-textos-curiosidadesdelrodaje {
-            display: flex;
-            gap: 14.5%;
-            flex-direction: column;
-
-
-            #decoracion {
-                display: flex;
-                text-align: center;
-                flex-direction: column;
-
-                h3 {
-                    font-size: 50px;
-                    padding: 0 20px;
-                    line-height: 50px;
-
-
-                }
-
-                h4 {
-                    padding: 0 20px;
-                    font-weight: 300;
-                    color: #666666;
-                    font-size: 40px;
-
-
-                }
-            }
-
-
-        }
     }
 
-    #seccion-produccionyestudios {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        max-width: 40%;
-
-
-
-
-        #textos-produccionyestudios-columna1 {
-            display: flex;
-            flex-direction: row;
-            justify-content: space-between;
-
-            #textos-produccionyestudios {
-                display: flex;
-                flex-direction: column;
-                justify-content: space-between;
-            }
-
-            #decoracion-produccionyestudios {
-                display: flex;
-                flex-direction: row;
-
-
-                h3 {
-                    font-size: 86px;
-                    padding: 20px 0px;
-                    writing-mode: vertical-lr;
-                    transform: rotate(00deg);
-                    letter-spacing: 30px;
-
-
-
-
-                }
-
-                h4 {
-                    writing-mode: vertical-rl;
-                    font-weight: 300;
-                    padding: 20px 0px;
-                    color: #666666;
-                    font-size: 41px;
-                    transform: rotate(00deg);
-
-
-
-                }
-
-            }
-
-            #decoracion-produccionyestudios::after {
-                content: "";
-                display: block;
-                width: 2px;
-                height: 900px;
-                background-color: #ff0867;
-                margin: 5px;
-                position: absolute;
-                left: 39.2%;
-
-            }
-
-        }
-
-
-
+    .tarjeta-produccion {
+        padding: 22px;
+        border-radius: 0 20px 20px 20px;
     }
-}
 
+    #textocolumna2 {
+        padding-top: 22px;
+    }
 
+    #seccionflex,
+    #textos-produccionyestudios-columna1,
+    #textos-produccionyestudios-columna2,
+    #ultimaseccion {
+        flex-direction: column;
+        gap: 20px;
+    }
 
+    #decoracion-produccionyestudios {
+        flex-direction: column-reverse;
+        border-left: none;
+        border-top: 2px solid crimson;
+        padding-left: 0;
+        padding-top: 16px;
+        text-align: center;
+    }
 
-#datoscuriosos {
-    margin: 30px;
-}
+    #decoracion-produccionyestudios h3,
+    #decoracion-produccionyestudios h4 {
+        writing-mode: horizontal-tb;
+        white-space: normal;
+        text-align: center;
+        text-align-last: center;
+    }
 
-#produccionyestudios {
-    margin: 30px;
-}
+    #decoracion-produccionyestudios h3 {
+        font-size: 2rem;
+        letter-spacing: 0.12em;
+    }
 
+    #decoracion-produccionyestudios h4 {
+        font-size: 1rem;
+        letter-spacing: normal;
+    }
 
-h3 {
-    font-size: xx-large;
-    font-weight: bold;
+    .grupo-curiosidades {
+        padding-top: 16px;
+        padding-left: 14px;
+    }
 
-}
+    #decoracion {
+        border-left: none;
+        border-top: 2px solid crimson;
+        padding: 16px 8px 4px 8px;
+    }
 
-article {
-    padding: 30px;
-}
+    #titulosup {
+        padding-left: 12px;
+    }
 
-footer {
-    article {
-        padding: 0;
+    #tituloinferior {
+        padding-right: 12px;
+    }
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    .link_logo,
+    .link_paginas {
+        margin: 8px;
+        padding: 12px 16px;
+        letter-spacing: 2px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 24px;
+        padding: 24px 5%;
+    }
+
+    #soporte {
+        align-items: center;
     }
 }
