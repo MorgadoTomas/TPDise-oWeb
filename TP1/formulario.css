@@ -1,16 +1,3 @@
-#soporte::after {
-        content: "";
-        display: block;
-        width: 2px;
-        height: 140px;
-        background-color: #ff0867;
-        margin: 0px;
-        position: absolute;
-        top: 119.3%;
-        
-   
-    
-    }
 
 #formulario{
     display: flex;
